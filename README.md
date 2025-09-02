@@ -1,13 +1,6 @@
 # rtcl_sellerverification_admin_script
+ 
  RadiusTheme Classima Seller Documents Upload Instructions
-
-/* earth_us_can_eur_asia_pacific_middleeast_js
-
-/* Offers a comprehensive JSON file containing all U.S. states and their cities.
-
-/* Ideal for developers needing a complete dataset for integration into applications.
-
-/* Last-updated-2025-14-8 
 
 ---
 
