@@ -1,0 +1,67 @@
+<div class="gmail_default"><span style="font-size: 18pt">Get Verified &amp; Earn a Checkmark!</span></div>
+&nbsp;
+<div class="gmail_default">Want to build more trust with buyers and sellers?</div>
+<div class="gmail_default">Upload your ID or business documents in our <b><span style="color: #ff0000">Seller Verification Center</span> </b></div>
+<div class="gmail_default">Once approved, you'll get a <img class="an1" src="https://fonts.gstatic.com/s/e/notoemoji/16.0/2705/72.png" alt="✅" width="19" height="19" data-emoji="✅" aria-label="✅" /> <span style="color: #ff0000"><strong>Verified Badge</strong></span> next to your name across the site.</div>
+&nbsp;
+<div></div>
+<div class="gmail_default">
+<h3><img class="an1" src="https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4e4/72.png" alt="📤" width="19" height="19" data-emoji="📤" aria-label="📤" /> <span style="color: #ff0000">How to Upload Your ID &amp; Documents</span></h3>
+To help keep our community safe and trustworthy, we may require a valid form of identification when posting certain listings.
+
+<span style="color: #ff0000"><strong>Follow these simple steps:</strong></span>
+
+<hr />
+
+<h4><img class="an1" src="https://fonts.gstatic.com/s/e/notoemoji/16.0/2705/72.png" alt="✅" width="19" height="19" data-emoji="✅" aria-label="✅" /> <span style="color: #ff0000"><strong>Accepted Documents</strong></span></h4>
+You may be asked to upload one or more of the following:
+<ul>
+ 	<li>Government-issued ID (Driver’s License, Passport, or State ID) <strong><span style="color: #ff0000">*Required*</span>  </strong></li>
+ 	<li>Proof of Ownership (e.g. Vehicle Title, Property Deed, Utility Bill) <strong><span style="color: #ff0000">*Optional*</span> </strong><strong> </strong></li>
+ 	<li>Business License (for vendor stores or business listings) <strong><span style="color: #ff0000">*Optional*</span>  </strong></li>
+</ul>
+
+<hr />
+
+<h4><img class="an1" src="https://fonts.gstatic.com/s/e/notoemoji/16.0/1f4f8/72.png" alt="📸" width="19" height="19" data-emoji="📸" aria-label="📸" /> <span style="color: #ff0000"><strong>How to Upload</strong></span></h4>
+<ol>
+ 	<li style="list-style-type: none">
+<ul>
+ 	<li><span style="color: #000000"><strong>Prepare Your Documents</strong></span>
+Take a clear photo or scan of your ID and documents. <strong><span style="color: #ff0000">Make sure:</span></strong>
+<ul>
+ 	<li><strong><span style="color: #ff0000">All text is legible</span></strong></li>
+ 	<li><strong><span style="color: #ff0000">No glare or blur</span></strong></li>
+ 	<li><strong><span style="color: #ff0000">Both sides of ID is required*</span></strong></li>
+</ul>
+</li>
+ 	<li><span style="color: #000000"><strong>File Formats Accepted</strong></span>
+<ul style="list-style-type: circle">
+ 	<li><span style="color: #ff0000"><strong>JPG or JPEG</strong></span></li>
+ 	<li><span style="color: #ff0000"><strong>Maximum size: 2MB per file </strong></span></li>
+</ul>
+</li>
+ 	<li><strong>Upload on the Form</strong>
+<ul style="list-style-type: circle">
+ 	<li><span style="color: #ff0000"><strong>Click the “Photo ID”</strong></span></li>
+ 	<li><span style="color: #ff0000"><strong>Click the “Other Documents”</strong></span></li>
+</ul>
+</li>
+</ul>
+</li>
+</ol>
+<ul>
+ 	<li>Select your file(s) from your device and wait for the upload to finish.</li>
+ 	<li>Once your documents are uploaded please wait 1 or 2 business days for approval status.</li>
+ 	<li>Once approved, you'll get a <img class="an1" src="https://fonts.gstatic.com/s/e/notoemoji/16.0/2705/72.png" alt="✅" width="19" height="19" data-emoji="✅" aria-label="✅" /> <span style="color: #ff0000"><strong>Verified Badge</strong></span> next to your name and account across the site.</li>
+</ul>
+&nbsp;
+
+<hr />
+
+<h4><img class="an1" src="https://fonts.gstatic.com/s/e/notoemoji/16.0/1f510/72.png" alt="🔐" width="19" height="19" data-emoji="🔐" aria-label="🔐" /> <span style="color: #ff0000">Your Privacy Matters</span></h4>
+Your documents are <span style="color: #ff0000"><strong>secured and encrypted</strong></span>.
+We never share your personal info — it’s only used to verify and protect our users.
+If you need help, contact our support team at <span style="color: #ff0000"><strong><a style="color: #ff0000" href="mailto:support@theclassifyads.com" rel="noopener">support@theclassifyads.com</a></strong></span>.
+
+</div>
